@@ -1,0 +1,5 @@
+{
+  "name": "CA Zenie",
+  "description": "A real-time, AI-powered exam hosting platform using Gemini for question generation and simulated sockets for live synchronization.",
+  "requestFramePermissions": []
+}
